@@ -1,11 +1,11 @@
 # Welcome to the [adsb.fi](https://adsb.fi/) wiki!
-## HArdware to consider
+## Hardware to consider
 
-Pi 3B or equivalent
-SD card
-Power supply
-RTL SDR with TXCO
-1090 Antenna
+* Pi 3B or equivalent
+* SD card
+* Power supply
+* RTL SDR with TXCO
+* 1090 Antenna
 
 ## Install readsb, a full featured ADS-B decoder and more!
 [https://github.com/adsbfi/readsb](https://github.com/adsbfi/readsb)
