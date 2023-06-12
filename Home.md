@@ -1,6 +1,7 @@
-Welcome to the adsb-fi-scripts wiki!
+# Welcome to the adsb-fi-scripts wiki!
 
-Links:
+## Install readsb, a full featured ADS-B decoder and more!
+[https://github.com/adsbfi/readsb](https://github.com/adsbfi/readsb)
 
-Install readsb, a full features ADS-B decoder and more!
-Link: 
+## Install both adsb.fi feed and MLAT clients.
+[https://github.com/adsbfi/adsb-fi-scripts](https://github.com/adsbfi/adsb-fi-scripts)
